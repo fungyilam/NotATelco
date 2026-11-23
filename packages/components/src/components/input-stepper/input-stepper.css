@@ -1,0 +1,5 @@
+@import "../../styles/base.css";
+div { display: inline-grid; grid-template-columns: auto auto 64px auto; gap: 8px; align-items: center; }
+button, input { height: 48px; border-radius: var(--ods-radius-full); border: 1.5px solid var(--ods-colours-basic-stroke); background: transparent; color: inherit; }
+input { text-align: center; border-radius: var(--ods-radius-small); }
+button { width: 48px; }

@@ -1,0 +1,6 @@
+@import "../../styles/base.css";
+figure { margin: 0; background: #000; border-radius: var(--ods-radius-small); overflow: hidden; }
+video { display: block; width: 100%; max-height: 360px; background: #111; }
+.controls { display: flex; gap: 8px; align-items: center; padding: 8px; color: white; }
+button { width: 40px; height: 40px; border: 0; border-radius: var(--ods-radius-full); background: transparent; color: inherit; cursor: pointer; }
+input { flex: 1; }

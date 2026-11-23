@@ -1,0 +1,12 @@
+@import "../../styles/base.css";
+button {
+  width: var(--ods-sizing-component-8); height: var(--ods-sizing-component-8); border-radius: var(--ods-radius-full);
+  border: 1.5px solid transparent; background: transparent; color: inherit; cursor: pointer;
+  display: inline-flex; align-items: center; justify-content: center; padding: 0;
+}
+button.primary { background: var(--ods-colours-basic-accent); color: var(--ods-colours-basic-text-on-accent); }
+button.secondary { background: var(--ods-colours-basic-text); color: var(--ods-colours-basic-background); }
+button.outline { border-color: var(--ods-colours-basic-stroke); }
+button:hover:not(:disabled) { background: var(--ods-colours-basic-background-subtle); }
+button.primary:hover:not(:disabled) { background: var(--ods-colours-basic-accent-hovered); }
+button:disabled { opacity: 0.45; cursor: not-allowed; }

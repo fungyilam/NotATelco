@@ -1,0 +1,8 @@
+@import "../../styles/base.css";
+label { display: inline-flex; align-items: center; gap: var(--ods-spacing-component-3); cursor: pointer; }
+input { position: absolute; opacity: 0; }
+.box { width: 24px; height: 24px; border: 1.5px solid var(--ods-colours-basic-stroke); border-radius: 999px; display: inline-flex; align-items: center; justify-content: center; }
+input:checked + .box { background: var(--ods-colours-basic-accent); border-color: var(--ods-colours-basic-accent); }
+input:checked + .box::after { content: ""; width: 12px; height: 12px; border-radius: 999px; background: white; }
+input:focus-visible + .box { outline: 2px solid var(--ods-colours-basic-focus); outline-offset: 3px; }
+input:disabled + .box { opacity: 0.45; }

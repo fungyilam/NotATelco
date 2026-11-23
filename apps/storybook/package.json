@@ -1,0 +1,23 @@
+{
+  "name": "@ods/storybook",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "storybook": "storybook dev -p 6006",
+    "build": "storybook build -o storybook-static"
+  },
+  "dependencies": {
+    "@ods/components": "workspace:*",
+    "@ods/tokens": "workspace:*",
+    "lit": "^3.2.1"
+  },
+  "devDependencies": {
+    "@storybook/addon-essentials": "^8.6.14",
+    "@storybook/web-components": "^8.6.14",
+    "@storybook/web-components-vite": "^8.6.14",
+    "storybook": "^8.6.14",
+    "vite": "^6.3.5"
+  },
+  "license": "MPL-2.0"
+}

@@ -1,0 +1,5 @@
+@import "../../styles/base.css";
+article { max-width: 420px; padding: 12px 16px; border-radius: var(--ods-radius-small); background: var(--ods-colours-basic-background-subtle); }
+:host([variant='outgoing']) article { margin-left: auto; background: var(--ods-colours-basic-accent); color: var(--ods-colours-basic-text-on-accent); }
+p { margin: 4px 0; }
+time { font-size: 12px; opacity: 0.8; }

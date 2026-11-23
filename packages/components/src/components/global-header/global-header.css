@@ -1,0 +1,10 @@
+@import "../../styles/base.css";
+header { min-height: var(--ods-sizing-component-15); display: flex; align-items: center; gap: var(--ods-spacing-component-5); padding: 0 var(--ods-spacing-component-7); background: var(--ods-colours-basic-background); border-bottom: 1px solid var(--ods-colours-basic-stroke-subtle); }
+nav { display: flex; gap: 16px; align-items: center; flex: 1; }
+.actions { margin-left: auto; display: flex; gap: 8px; }
+.menu { display: none; border: 0; background: transparent; color: inherit; }
+@media (max-width: 768px) {
+  .menu { display: inline-flex; }
+  nav { display: none; position: absolute; top: 64px; left: 0; right: 0; flex-direction: column; padding: 16px; background: var(--ods-colours-basic-background); }
+  nav.open { display: flex; }
+}

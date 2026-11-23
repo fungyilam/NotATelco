@@ -1,0 +1,19 @@
+Mozilla Public License Version 2.0
+==================================
+
+This Source Code Form is subject to the terms of the Mozilla Public
+License, v. 2.0. If a copy of the MPL was not distributed with this
+file, You can obtain one at https://mozilla.org/MPL/2.0/.
+
+Brand restriction
+-----------------
+
+Deutsche Telekom fully reserves all rights to the Telekom brand. The
+magenta accent, TeleNeo typeface, logo, header, and footer in this
+repository are brand assets. They are present so this internal library
+can match the ODS OneID Figma file. They are not covered by the MPL
+grant for use outside Deutsche Telekom, and this repository does not
+relicense them.
+
+Interaction patterns adapted from Telekom Scale remain under MPL-2.0.
+Scale is available at https://github.com/telekom/scale.

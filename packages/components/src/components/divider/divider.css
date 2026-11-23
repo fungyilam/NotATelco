@@ -1,0 +1,4 @@
+@import "../../styles/base.css";
+:host { display: block; background: var(--ods-colours-basic-stroke-subtle); border: 0; }
+:host([orientation='horizontal']) { height: 1px; width: 100%; margin: var(--ods-spacing-component-5) 0; }
+:host([orientation='vertical']) { width: 1px; height: 100%; min-height: var(--ods-sizing-component-8); display: inline-block; }

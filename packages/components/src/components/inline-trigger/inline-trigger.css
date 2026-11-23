@@ -1,0 +1,2 @@
+@import "../../styles/base.css";
+button { min-height: 40px; display: inline-flex; align-items: center; gap: 4px; border: 0; background: transparent; color: var(--ods-colours-functional-info); cursor: pointer; font-weight: var(--ods-typography-body-m-bold-weight); padding: 0; }

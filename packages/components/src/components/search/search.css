@@ -1,0 +1,8 @@
+@import "../../styles/base.css";
+label { display: grid; gap: var(--ods-spacing-component-2); }
+label.inline { grid-template-columns: auto 1fr; align-items: center; }
+.control { display: flex; align-items: center; gap: var(--ods-spacing-component-3); min-height: var(--ods-sizing-component-12); padding: 0 var(--ods-spacing-component-5); border: 1.5px solid var(--ods-colours-basic-stroke-subtle); border-radius: var(--ods-radius-small); background: var(--ods-colours-basic-background); }
+label.invalid .control { border-color: var(--ods-colours-functional-error); }
+input, textarea { flex: 1; border: 0; background: transparent; color: inherit; font: inherit; min-height: 40px; resize: vertical; padding: var(--ods-spacing-component-3) 0; }
+small { color: var(--ods-colours-basic-text-recessive); }
+label.invalid small { color: var(--ods-colours-functional-error); }

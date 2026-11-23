@@ -1,0 +1,15 @@
+@import "../../styles/base.css";
+.card {
+  display: grid; gap: var(--ods-spacing-component-4);
+  padding: var(--ods-spacing-component-5);
+  border-radius: var(--ods-radius-small);
+  background: var(--ods-colours-basic-background-elevated);
+  border: 1px solid var(--ods-colours-basic-stroke-subtle);
+  color: inherit; text-decoration: none;
+}
+.media { min-height: 120px; border-radius: var(--ods-radius-extra-small); background: var(--ods-colours-basic-background-subtle); display: grid; place-items: center; }
+h3, p { margin: 0; }
+p, small { color: var(--ods-colours-basic-text-recessive); }
+.selected { outline: 2px solid var(--ods-colours-basic-accent); }
+button.card, a.card { width: 100%; text-align: left; cursor: pointer; font: inherit; }
+.row { display: flex; justify-content: space-between; align-items: center; gap: 12px; }

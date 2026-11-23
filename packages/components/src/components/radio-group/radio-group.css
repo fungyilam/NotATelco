@@ -1,0 +1,4 @@
+@import "../../styles/base.css";
+fieldset { border: 0; margin: 0; padding: 0; }
+legend { font-weight: var(--ods-typography-body-m-bold-weight); margin-bottom: var(--ods-spacing-component-3); }
+div { display: grid; gap: var(--ods-spacing-component-3); }

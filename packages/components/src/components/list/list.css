@@ -1,0 +1,2 @@
+@import "../../styles/base.css";
+:host { display: grid; gap: 0; }

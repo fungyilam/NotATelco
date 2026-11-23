@@ -1,0 +1,9 @@
+@import "../../styles/base.css";
+:host { display: inline-flex; }
+button {
+  width: var(--ods-sizing-component-15); height: var(--ods-sizing-component-15); border: 0; border-radius: var(--ods-radius-full);
+  background: var(--ods-colours-basic-accent); color: var(--ods-colours-basic-text-on-accent); cursor: pointer;
+  display: inline-flex; align-items: center; justify-content: center;
+  box-shadow: var(--ods-elevation-shadow);
+}
+button:hover { background: var(--ods-colours-basic-accent-hovered); }

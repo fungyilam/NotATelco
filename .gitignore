@@ -1,0 +1,10 @@
+node_modules
+dist
+loader
+www
+storybook-static
+packages/components/src/icons.js
+.stencil
+*.tsbuildinfo
+.DS_Store
+src/global/tokens.css

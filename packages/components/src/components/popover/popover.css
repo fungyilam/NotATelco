@@ -1,0 +1,8 @@
+@import "../../styles/base.css";
+:host { position: relative; display: inline-block; }
+.panel {
+  position: absolute; z-index: 2; margin-top: 8px; min-width: 220px;
+  padding: var(--ods-spacing-component-5); border-radius: var(--ods-radius-small);
+  background: var(--ods-colours-basic-background-elevated); box-shadow: var(--ods-elevation-shadow);
+  display: grid; gap: var(--ods-spacing-component-3);
+}

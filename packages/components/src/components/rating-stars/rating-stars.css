@@ -1,0 +1,4 @@
+@import "../../styles/base.css";
+div { display: inline-flex; gap: 4px; }
+button { width: 40px; height: 40px; border: 0; background: transparent; color: var(--ods-colours-basic-stroke-subtle); cursor: pointer; }
+button.on { color: var(--ods-colours-basic-accent); }

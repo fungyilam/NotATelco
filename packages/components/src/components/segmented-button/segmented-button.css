@@ -1,0 +1,4 @@
+@import "../../styles/base.css";
+div { display: inline-flex; padding: 4px; gap: 4px; border-radius: var(--ods-radius-full); background: var(--ods-colours-basic-background-subtle); }
+button { min-height: 40px; padding: 0 16px; border: 0; border-radius: var(--ods-radius-full); background: transparent; color: inherit; cursor: pointer; }
+button[aria-checked='true'] { background: var(--ods-colours-basic-background); box-shadow: var(--ods-elevation-shadow); }

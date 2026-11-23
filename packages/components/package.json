@@ -1,0 +1,36 @@
+{
+  "name": "@ods/components",
+  "version": "0.1.0",
+  "private": true,
+  "description": "ODS OneID web components.",
+  "type": "module",
+  "main": "dist/index.cjs.js",
+  "module": "dist/index.js",
+  "types": "dist/types/components.d.ts",
+  "collection": "dist/collection/collection-manifest.json",
+  "files": [
+    "dist/",
+    "loader/"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/types/components.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs.js"
+    },
+    "./loader": "./loader/index.js",
+    "./css": "./dist/ods/ods.css"
+  },
+  "scripts": {
+    "build": "node ./scripts/sync-tokens.mjs && stencil build",
+    "start": "node ./scripts/sync-tokens.mjs && stencil build --dev --watch --serve"
+  },
+  "dependencies": {
+    "@ods/icons": "workspace:*",
+    "@ods/tokens": "workspace:*"
+  },
+  "devDependencies": {
+    "@stencil/core": "4.35.1"
+  },
+  "license": "MPL-2.0"
+}

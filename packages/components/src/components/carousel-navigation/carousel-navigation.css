@@ -1,0 +1,4 @@
+@import "../../styles/base.css";
+div { display: inline-flex; align-items: center; gap: 8px; }
+button { width: 40px; height: 40px; border-radius: var(--ods-radius-full); border: 0; background: transparent; color: inherit; cursor: pointer; }
+button[aria-current='true'] { background: var(--ods-colours-basic-accent); color: var(--ods-colours-basic-text-on-accent); }

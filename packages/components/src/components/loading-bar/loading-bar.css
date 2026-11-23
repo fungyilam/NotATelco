@@ -1,0 +1,5 @@
+@import "../../styles/base.css";
+:host { display: block; height: 4px; background: var(--ods-colours-basic-background-subtle); overflow: hidden; border-radius: var(--ods-radius-full); }
+.bar { display: block; height: 100%; background: var(--ods-colours-basic-accent); }
+.indeterminate { width: 40%; animation: ods-slide 1.1s ease-in-out infinite; }
+@keyframes ods-slide { from { transform: translateX(-120%); } to { transform: translateX(280%); } }

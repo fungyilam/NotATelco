@@ -1,0 +1,2 @@
+@import "../../styles/base.css";
+:host { display: block; border-top: 1px solid var(--ods-colours-basic-stroke-subtle); }

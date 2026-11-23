@@ -1,0 +1,3 @@
+@import "../../styles/base.css";
+.mark, a { display: inline-flex; align-items: center; gap: 8px; color: inherit; text-decoration: none; font-weight: var(--ods-typography-body-m-bold-weight); }
+svg { width: 32px; height: 32px; display: block; }

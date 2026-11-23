@@ -1,0 +1,57 @@
+@import "../../styles/base.css";
+:host { display: inline-flex; max-width: 100%; }
+.button {
+  appearance: none;
+  border: 1.5px solid transparent;
+  background: transparent;
+  color: var(--ods-colours-basic-text);
+  font-family: var(--ods-typography-font-family);
+  font-size: var(--ods-typography-body-l-size);
+  font-weight: var(--ods-typography-body-l-weight);
+  line-height: var(--ods-typography-body-l-line-height);
+  letter-spacing: var(--ods-typography-body-l-letter-spacing);
+  min-height: var(--ods-sizing-component-15);
+  padding: 0 var(--ods-spacing-component-8);
+  border-radius: var(--ods-radius-full);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--ods-spacing-component-3);
+  cursor: pointer;
+  max-width: 100%;
+}
+.button.small {
+  min-height: var(--ods-sizing-component-12);
+  padding-inline: var(--ods-spacing-component-5);
+  font-size: var(--ods-typography-body-m-size);
+  line-height: var(--ods-typography-body-m-line-height);
+  font-weight: var(--ods-typography-body-m-bold-weight);
+}
+.button.icon-only { width: var(--ods-sizing-component-15); padding: 0; }
+.button.icon-only.small { width: var(--ods-sizing-component-12); }
+.button.wrap {
+  max-width: 508px;
+  white-space: normal;
+  text-align: center;
+  padding-block: var(--ods-spacing-component-4);
+}
+.button.primary { background: var(--ods-colours-basic-accent); color: var(--ods-colours-basic-text-on-accent); }
+.button.primary:hover:not(:disabled) { background: var(--ods-colours-basic-accent-hovered); }
+.button.primary:active:not(:disabled) { background: var(--ods-colours-basic-accent-pressed); }
+.button.secondary { background: var(--ods-colours-basic-text); color: var(--ods-colours-basic-background); }
+.button.secondary:hover:not(:disabled) { opacity: 0.86; }
+.button.secondary:active:not(:disabled) { opacity: 0.72; }
+.button.outline { border-color: var(--ods-colours-basic-stroke); }
+.button.outline:hover:not(:disabled),
+.button.subtle:hover:not(:disabled),
+.button.ghost:hover:not(:disabled) { background: var(--ods-colours-basic-background-subtle); }
+.button.subtle { background: var(--ods-colours-basic-background-subtle); }
+.button:disabled { cursor: not-allowed; opacity: 0.45; }
+.content { display: inline-flex; align-items: center; gap: var(--ods-spacing-component-2); }
+.spinner {
+  width: 1em; height: 1em;
+  border: 2px solid currentColor; border-right-color: transparent;
+  border-radius: var(--ods-radius-full);
+  animation: ods-spin 0.7s linear infinite;
+}
+@keyframes ods-spin { to { transform: rotate(360deg); } }

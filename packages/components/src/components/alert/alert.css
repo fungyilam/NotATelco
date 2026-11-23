@@ -1,0 +1,8 @@
+@import "../../styles/base.css";
+div { display: grid; grid-template-columns: auto 1fr auto; gap: var(--ods-spacing-component-4); align-items: start; padding: var(--ods-spacing-component-5); border-radius: var(--ods-radius-small); background: var(--ods-colours-functional-info-subtle); }
+strong { display: block; margin-bottom: 4px; }
+.info { background: var(--ods-colours-functional-info-subtle); }
+.success { background: var(--ods-colours-functional-success-subtle); }
+.warning { background: var(--ods-colours-functional-warning-subtle); }
+.error { background: var(--ods-colours-functional-error-subtle); }
+button { border: 0; background: transparent; color: inherit; cursor: pointer; }

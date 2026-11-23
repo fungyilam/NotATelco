@@ -1,0 +1,7 @@
+@import "../../styles/base.css";
+:host { position: relative; display: inline-flex; }
+span {
+  position: absolute; left: 50%; bottom: calc(100% + 8px); transform: translateX(-50%);
+  background: var(--ods-colours-basic-text); color: var(--ods-colours-basic-background);
+  border-radius: var(--ods-radius-extra-small); padding: 4px 8px; white-space: nowrap; font-size: 14px;
+}

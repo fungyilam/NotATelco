@@ -1,0 +1,9 @@
+@import "../../styles/base.css";
+:host { position: relative; display: inline-block; }
+label { display: grid; gap: 8px; }
+.control { display: flex; align-items: center; min-height: 48px; border: 1.5px solid var(--ods-colours-basic-stroke-subtle); border-radius: var(--ods-radius-small); padding: 0 8px 0 16px; }
+input { border: 0; background: transparent; color: inherit; width: 80px; font: inherit; }
+.panel { position: absolute; z-index: 4; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 8px; padding: 8px; height: 220px; background: var(--ods-colours-basic-background-elevated); border-radius: var(--ods-radius-small); box-shadow: var(--ods-elevation-shadow); }
+ul { list-style: none; margin: 0; padding: 0; overflow: auto; }
+button { border: 0; background: transparent; color: inherit; cursor: pointer; min-width: 48px; min-height: 32px; border-radius: var(--ods-radius-full); }
+button[aria-pressed='true'] { background: var(--ods-colours-basic-accent); color: var(--ods-colours-basic-text-on-accent); }

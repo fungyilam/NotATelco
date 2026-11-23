@@ -1,0 +1,5 @@
+@import "../../styles/base.css";
+ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 16px; }
+li { display: grid; grid-template-columns: 72px 1fr; column-gap: 12px; border-left: 2px solid var(--ods-colours-basic-accent); padding-left: 12px; }
+time { grid-row: 1 / span 2; color: var(--ods-colours-basic-text-recessive); }
+p { margin: 4px 0 0; grid-column: 2; }

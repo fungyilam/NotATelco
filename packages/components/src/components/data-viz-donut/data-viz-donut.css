@@ -1,0 +1,7 @@
+@import "../../styles/base.css";
+figure { margin: 0; display: grid; gap: 8px; }
+svg { width: 100%; height: auto; }
+rect, polyline, .value { stroke: var(--ods-colours-basic-accent); fill: var(--ods-colours-basic-accent); }
+polyline, .value, .track { fill: none; stroke-width: 4; }
+.track { stroke: var(--ods-colours-basic-background-subtle); }
+text { fill: var(--ods-colours-basic-text); font-size: 18px; font-weight: 700; }

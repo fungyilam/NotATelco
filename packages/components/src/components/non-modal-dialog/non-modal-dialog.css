@@ -1,0 +1,11 @@
+@import "../../styles/base.css";
+.layer { position: fixed; inset: 0; z-index: 20; display: grid; place-items: center; }
+.dim { position: absolute; inset: 0; border: 0; background: var(--ods-elevation-overlay); }
+.panel, .sheet { position: relative; z-index: 1; width: min(560px, calc(100% - 32px)); background: var(--ods-colours-basic-background); color: var(--ods-colours-basic-text); border-radius: var(--ods-radius-small); box-shadow: var(--ods-elevation-shadow); padding: var(--ods-spacing-component-7); display: grid; gap: var(--ods-spacing-component-5); }
+.sheet { height: 100%; }
+header, footer { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+h2 { margin: 0; font-size: var(--ods-typography-title-s-size); }
+:host([placement='start']) .layer { justify-content: start; }
+:host([placement='end']) .layer { justify-content: end; }
+:host([placement='bottom']) .layer { align-items: end; }
+:host([placement='bottom']) .sheet { width: 100%; height: auto; border-radius: var(--ods-radius-medium) var(--ods-radius-medium) 0 0; }

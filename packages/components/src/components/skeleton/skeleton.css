@@ -1,0 +1,5 @@
+@import "../../styles/base.css";
+:host { display: block; background: linear-gradient(90deg, var(--ods-colours-basic-background-subtle), var(--ods-colours-shades-neutral-200), var(--ods-colours-basic-background-subtle)); background-size: 200% 100%; animation: ods-shimmer 1.2s ease-in-out infinite; border-radius: var(--ods-radius-extra-small); height: 16px; }
+:host([variant='rect']) { height: 96px; border-radius: var(--ods-radius-small); }
+:host([variant='circle']) { width: 48px; height: 48px; border-radius: var(--ods-radius-full); }
+@keyframes ods-shimmer { from { background-position: 100% 0; } to { background-position: -100% 0; } }

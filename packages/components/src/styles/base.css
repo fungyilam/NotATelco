@@ -1,0 +1,25 @@
+:host {
+  display: block;
+  color: var(--ods-colours-basic-text);
+  font-family: var(--ods-typography-font-family);
+  font-size: var(--ods-typography-body-m-size);
+  line-height: var(--ods-typography-body-m-line-height);
+  box-sizing: border-box;
+}
+
+:host *,
+:host *::before,
+:host *::after {
+  box-sizing: border-box;
+}
+
+:host(:focus-visible),
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid var(--ods-colours-basic-focus);
+  outline-offset: 3px;
+}

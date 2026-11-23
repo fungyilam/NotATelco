@@ -1,0 +1,5 @@
+@import "../../styles/base.css";
+table { width: 100%; border-collapse: collapse; }
+caption { text-align: left; font-weight: var(--ods-typography-body-m-bold-weight); margin-bottom: 8px; }
+th, td { text-align: left; padding: 12px 8px; border-bottom: 1px solid var(--ods-colours-basic-stroke-subtle); }
+th button { border: 0; background: transparent; color: inherit; font: inherit; font-weight: var(--ods-typography-body-m-bold-weight); cursor: pointer; padding: 0; }

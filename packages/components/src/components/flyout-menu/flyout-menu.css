@@ -1,0 +1,6 @@
+@import "../../styles/base.css";
+:host { position: relative; display: inline-block; }
+button { min-height: 48px; display: inline-flex; align-items: center; gap: 8px; border-radius: var(--ods-radius-full); border: 1.5px solid var(--ods-colours-basic-stroke); background: transparent; color: inherit; padding: 0 16px; cursor: pointer; }
+ul { position: absolute; z-index: 3; min-width: 200px; margin: 8px 0 0; padding: 8px; list-style: none; background: var(--ods-colours-basic-background-elevated); border-radius: var(--ods-radius-small); box-shadow: var(--ods-elevation-shadow); }
+li button { width: 100%; border: 0; justify-content: flex-start; background: transparent; }
+li button:hover { background: var(--ods-colours-basic-background-subtle); }

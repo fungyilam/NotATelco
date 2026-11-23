@@ -1,0 +1,2 @@
+@import "../../styles/base.css";
+:host { display: block; padding: var(--ods-spacing-component-5) 0; }

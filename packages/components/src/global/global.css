@@ -1,0 +1,9 @@
+@import "./tokens.css";
+
+html,
+body {
+  margin: 0;
+  background: var(--ods-colours-basic-background);
+  color: var(--ods-colours-basic-text);
+  font-family: var(--ods-typography-font-family);
+}

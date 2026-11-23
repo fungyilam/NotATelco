@@ -1,0 +1,3 @@
+@import "../../styles/base.css";
+label { display: grid; grid-template-columns: 1fr auto; gap: var(--ods-spacing-component-2) var(--ods-spacing-component-5); align-items: center; }
+input { grid-column: 1 / -1; width: 100%; accent-color: var(--ods-colours-basic-accent); }

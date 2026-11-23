@@ -1,0 +1,5 @@
+@import "../../styles/base.css";
+ol { display: flex; gap: 16px; list-style: none; margin: 0; padding: 0; }
+li { color: var(--ods-colours-basic-text-recessive); }
+li.done, li[aria-current='step'] { color: var(--ods-colours-basic-text); font-weight: var(--ods-typography-body-m-bold-weight); }
+li[aria-current='step'] { box-shadow: inset 0 -2px 0 var(--ods-colours-basic-accent); }

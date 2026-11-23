@@ -1,0 +1,5 @@
+@import "../../styles/base.css";
+article { display: grid; grid-template-columns: 1.4fr 1fr; gap: 16px; padding: 16px; border-radius: var(--ods-radius-small); background: var(--ods-colours-basic-background-subtle); }
+h3, p { margin: 0 0 8px; }
+.media { min-height: 120px; border-radius: var(--ods-radius-extra-small); background: var(--ods-colours-basic-background); }
+@media (max-width: 768px) { article { grid-template-columns: 1fr; } }

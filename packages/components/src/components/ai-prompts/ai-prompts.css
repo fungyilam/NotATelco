@@ -1,0 +1,6 @@
+@import "../../styles/base.css";
+:host { display: grid; gap: 12px; }
+.suggestions, form { display: flex; flex-wrap: wrap; gap: 8px; align-items: end; }
+.suggestions button { min-height: 40px; border-radius: var(--ods-radius-full); border: 1px solid var(--ods-colours-basic-stroke-subtle); background: var(--ods-colours-basic-background); color: inherit; padding: 0 12px; cursor: pointer; }
+textarea { min-width: 240px; border-radius: var(--ods-radius-small); border: 1.5px solid var(--ods-colours-basic-stroke-subtle); background: transparent; color: inherit; font: inherit; padding: 8px 12px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }

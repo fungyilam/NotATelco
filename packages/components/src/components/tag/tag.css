@@ -1,0 +1,13 @@
+@import "../../styles/base.css";
+.chip {
+  display: inline-flex; align-items: center; min-height: 32px;
+  padding: 0 var(--ods-spacing-component-4);
+  border-radius: var(--ods-radius-full);
+  background: var(--ods-colours-basic-background-subtle);
+  font-weight: var(--ods-typography-body-m-bold-weight);
+}
+.chip.accent { background: var(--ods-colours-basic-accent); color: var(--ods-colours-basic-text-on-accent); }
+.chip.success { background: var(--ods-colours-functional-success-subtle); color: var(--ods-colours-functional-success); }
+.chip.warning { background: var(--ods-colours-functional-warning-subtle); color: var(--ods-colours-functional-warning); }
+.chip.error { background: var(--ods-colours-functional-error-subtle); color: var(--ods-colours-functional-error); }
+.chip.selected { outline: 2px solid var(--ods-colours-basic-accent); }

@@ -1,0 +1,4 @@
+@import "../../styles/base.css";
+a { color: var(--ods-colours-functional-info); font-weight: var(--ods-typography-body-m-bold-weight); text-underline-offset: 3px; }
+a.secondary { color: var(--ods-colours-basic-text); }
+a:hover { color: var(--ods-colours-basic-accent); }

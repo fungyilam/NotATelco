@@ -1,0 +1,2 @@
+@import "../../styles/base.css";
+div { display: flex; gap: 4px; border-bottom: 1px solid var(--ods-colours-basic-stroke-subtle); }

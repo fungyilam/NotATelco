@@ -1,0 +1,3 @@
+@import "../../styles/base.css";
+button { min-height: 48px; padding: 0 16px; border: 0; border-bottom: 2px solid transparent; background: transparent; color: var(--ods-colours-basic-text-recessive); cursor: pointer; font-weight: var(--ods-typography-body-m-bold-weight); }
+button[aria-selected='true'] { color: var(--ods-colours-basic-text); border-bottom-color: var(--ods-colours-basic-accent); }

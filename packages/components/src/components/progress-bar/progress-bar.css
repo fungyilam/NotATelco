@@ -1,0 +1,4 @@
+@import "../../styles/base.css";
+.row { display: flex; justify-content: space-between; margin-bottom: 8px; font-size: 14px; }
+div[role='progressbar'] { height: 8px; background: var(--ods-colours-basic-background-subtle); border-radius: var(--ods-radius-full); overflow: hidden; }
+span[style] { display: block; height: 100%; background: var(--ods-colours-basic-accent); }

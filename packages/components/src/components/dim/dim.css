@@ -1,0 +1,3 @@
+@import "../../styles/base.css";
+:host { display: contents; }
+.dim { position: fixed; inset: 0; border: 0; background: var(--ods-elevation-overlay); cursor: pointer; }

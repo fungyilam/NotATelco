@@ -1,0 +1,11 @@
+{
+  "name": "@ods/icons",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "SVG icons used by ODS OneID components.",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "license": "MPL-2.0"
+}

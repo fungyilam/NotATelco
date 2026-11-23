@@ -1,0 +1,181 @@
+/*
+ * ODS OneID tokens.
+ * Names follow the Figma variables in --ODS-OneID-Web-Components
+ * (colours/basic/accent → --ods-colours-basic-accent).
+ * Confirmed from Figma: accent #e20074, text-on-accent #ffffff,
+ * neutral shade 300 #616161, dark background-subtle #202020,
+ * radius zero 0, extra-small 4, small 16, full 999,
+ * spacing/component/1 2, /2 4, /5 16, /8 32,
+ * sizing/component/15 64, /20 160,
+ * body L TeleNeo Var 20/24 weight 655.
+ * TeleNeo Var is proprietary and is not bundled. The stack falls back
+ * to a system sans until the font files are added locally.
+ */
+
+:root,
+[data-ods-scheme="light"] {
+  color-scheme: light;
+  --ods-colours-basic-accent: #e20074;
+  --ods-colours-basic-accent-hovered: #c00063;
+  --ods-colours-basic-accent-pressed: #9e0051;
+  --ods-colours-basic-accent-subtle: #fff0f8;
+  --ods-colours-basic-text: #000000;
+  --ods-colours-basic-text-recessive: #616161;
+  --ods-colours-basic-text-disabled: rgba(0, 0, 0, 0.4);
+  --ods-colours-basic-text-on-accent: #ffffff;
+  --ods-colours-basic-text-inverted: #ffffff;
+  --ods-colours-basic-background: #ffffff;
+  --ods-colours-basic-background-subtle: #f1f1f1;
+  --ods-colours-basic-background-elevated: #ffffff;
+  --ods-colours-basic-stroke: #000000;
+  --ods-colours-basic-stroke-subtle: #d0d0d0;
+  --ods-colours-basic-focus: #000000;
+  --ods-colours-shades-neutral-100: #f1f1f1;
+  --ods-colours-shades-neutral-200: #d0d0d0;
+  --ods-colours-shades-neutral-300: #616161;
+  --ods-colours-shades-neutral-400: #3c3c3c;
+  --ods-colours-shades-neutral-700: #202020;
+  --ods-colours-shades-neutral-900: #000000;
+  --ods-colours-functional-success: #1b7a1b;
+  --ods-colours-functional-success-subtle: #e8f6e8;
+  --ods-colours-functional-warning: #8a5a00;
+  --ods-colours-functional-warning-subtle: #fff4d6;
+  --ods-colours-functional-error: #d91308;
+  --ods-colours-functional-error-subtle: #ffe8e6;
+  --ods-colours-functional-info: #005f86;
+  --ods-colours-functional-info-subtle: #e5f4fa;
+  --ods-elevation-overlay: rgba(0, 0, 0, 0.45);
+  --ods-elevation-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+[data-ods-scheme="dark"] {
+  color-scheme: dark;
+  --ods-colours-basic-accent: #e20074;
+  --ods-colours-basic-accent-hovered: #ec59a5;
+  --ods-colours-basic-accent-pressed: #f080ba;
+  --ods-colours-basic-accent-subtle: #33001a;
+  --ods-colours-basic-text: #ffffff;
+  --ods-colours-basic-text-recessive: #b6b6b6;
+  --ods-colours-basic-text-disabled: rgba(255, 255, 255, 0.35);
+  --ods-colours-basic-text-on-accent: #ffffff;
+  --ods-colours-basic-text-inverted: #000000;
+  --ods-colours-basic-background: #000000;
+  --ods-colours-basic-background-subtle: #202020;
+  --ods-colours-basic-background-elevated: #2a2a2a;
+  --ods-colours-basic-stroke: #ffffff;
+  --ods-colours-basic-stroke-subtle: #4b4b4b;
+  --ods-colours-basic-focus: #ffffff;
+  --ods-colours-shades-neutral-100: #202020;
+  --ods-colours-shades-neutral-200: #3c3c3c;
+  --ods-colours-shades-neutral-300: #b6b6b6;
+  --ods-colours-shades-neutral-400: #d0d0d0;
+  --ods-colours-shades-neutral-700: #f1f1f1;
+  --ods-colours-shades-neutral-900: #ffffff;
+  --ods-colours-functional-success: #7dcc4a;
+  --ods-colours-functional-success-subtle: #14300c;
+  --ods-colours-functional-warning: #f6c453;
+  --ods-colours-functional-warning-subtle: #3a2c08;
+  --ods-colours-functional-error: #ff6b63;
+  --ods-colours-functional-error-subtle: #3d1210;
+  --ods-colours-functional-info: #7ec8e3;
+  --ods-colours-functional-info-subtle: #062838;
+  --ods-elevation-overlay: rgba(0, 0, 0, 0.62);
+  --ods-elevation-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-ods-scheme="light"]) {
+    color-scheme: dark;
+    --ods-colours-basic-accent: #e20074;
+    --ods-colours-basic-accent-hovered: #ec59a5;
+    --ods-colours-basic-accent-pressed: #f080ba;
+    --ods-colours-basic-accent-subtle: #33001a;
+    --ods-colours-basic-text: #ffffff;
+    --ods-colours-basic-text-recessive: #b6b6b6;
+    --ods-colours-basic-text-disabled: rgba(255, 255, 255, 0.35);
+    --ods-colours-basic-text-on-accent: #ffffff;
+    --ods-colours-basic-text-inverted: #000000;
+    --ods-colours-basic-background: #000000;
+    --ods-colours-basic-background-subtle: #202020;
+    --ods-colours-basic-background-elevated: #2a2a2a;
+    --ods-colours-basic-stroke: #ffffff;
+    --ods-colours-basic-stroke-subtle: #4b4b4b;
+    --ods-colours-basic-focus: #ffffff;
+    --ods-colours-shades-neutral-100: #202020;
+    --ods-colours-shades-neutral-200: #3c3c3c;
+    --ods-colours-shades-neutral-300: #b6b6b6;
+    --ods-colours-shades-neutral-400: #d0d0d0;
+    --ods-colours-shades-neutral-700: #f1f1f1;
+    --ods-colours-shades-neutral-900: #ffffff;
+    --ods-colours-functional-success: #7dcc4a;
+    --ods-colours-functional-success-subtle: #14300c;
+    --ods-colours-functional-warning: #f6c453;
+    --ods-colours-functional-warning-subtle: #3a2c08;
+    --ods-colours-functional-error: #ff6b63;
+    --ods-colours-functional-error-subtle: #3d1210;
+    --ods-colours-functional-info: #7ec8e3;
+    --ods-colours-functional-info-subtle: #062838;
+    --ods-elevation-overlay: rgba(0, 0, 0, 0.62);
+    --ods-elevation-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+  }
+}
+
+:root {
+  --ods-typography-font-family: "TeleNeo Var", "TeleNeo", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --ods-typography-body-l-size: 20px;
+  --ods-typography-body-l-line-height: 24px;
+  --ods-typography-body-l-weight: 655;
+  --ods-typography-body-l-letter-spacing: 0;
+  --ods-typography-body-m-size: 16px;
+  --ods-typography-body-m-line-height: 20px;
+  --ods-typography-body-m-weight: 400;
+  --ods-typography-body-m-bold-weight: 655;
+  --ods-typography-body-s-size: 14px;
+  --ods-typography-body-s-line-height: 18px;
+  --ods-typography-title-l-size: 32px;
+  --ods-typography-title-l-line-height: 40px;
+  --ods-typography-title-m-size: 24px;
+  --ods-typography-title-m-line-height: 32px;
+  --ods-typography-title-s-size: 20px;
+  --ods-typography-title-s-line-height: 24px;
+
+  --ods-spacing-component-1: 2px;
+  --ods-spacing-component-2: 4px;
+  --ods-spacing-component-3: 8px;
+  --ods-spacing-component-4: 12px;
+  --ods-spacing-component-5: 16px;
+  --ods-spacing-component-6: 20px;
+  --ods-spacing-component-7: 24px;
+  --ods-spacing-component-8: 32px;
+  --ods-spacing-component-9: 40px;
+  --ods-spacing-component-10: 48px;
+
+  --ods-sizing-component-8: 32px;
+  --ods-sizing-component-12: 48px;
+  --ods-sizing-component-15: 64px;
+  --ods-sizing-component-20: 160px;
+
+  --ods-radius-zero: 0;
+  --ods-radius-extra-small: 4px;
+  --ods-radius-small: 16px;
+  --ods-radius-medium: 24px;
+  --ods-radius-large: 32px;
+  --ods-radius-full: 999px;
+
+  --ods-layout-page-max: 1440px;
+  --ods-layout-gutter: 24px;
+  --ods-layout-breakpoint-s: 480px;
+  --ods-layout-breakpoint-m: 768px;
+  --ods-layout-breakpoint-l: 1040px;
+  --ods-layout-breakpoint-xl: 1440px;
+
+  font-family: var(--ods-typography-font-family);
+}
+
+[data-ods-brand="neutral"] {
+  --ods-colours-basic-accent: #1f1f1f;
+  --ods-colours-basic-accent-hovered: #000000;
+  --ods-colours-basic-accent-pressed: #000000;
+  --ods-colours-basic-accent-subtle: #f1f1f1;
+  --ods-colours-basic-text-on-accent: #ffffff;
+}

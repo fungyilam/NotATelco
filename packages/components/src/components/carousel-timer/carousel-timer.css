@@ -1,0 +1,3 @@
+@import "../../styles/base.css";
+div { height: 4px; background: var(--ods-colours-basic-background-subtle); border-radius: var(--ods-radius-full); overflow: hidden; }
+span { display: block; height: 100%; background: var(--ods-colours-basic-accent); }

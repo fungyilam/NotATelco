@@ -1,0 +1,20 @@
+@import "../../styles/base.css";
+.field, label { display: grid; gap: var(--ods-spacing-component-2); position: relative; }
+button, input {
+  min-height: var(--ods-sizing-component-12);
+  border-radius: var(--ods-radius-small);
+  border: 1.5px solid var(--ods-colours-basic-stroke-subtle);
+  background: var(--ods-colours-basic-background);
+  color: inherit;
+  padding: 0 var(--ods-spacing-component-5);
+  text-align: left;
+}
+ul {
+  list-style: none; margin: var(--ods-spacing-component-2) 0 0; padding: var(--ods-spacing-component-2);
+  border: 1.5px solid var(--ods-colours-basic-stroke-subtle);
+  border-radius: var(--ods-radius-small);
+  background: var(--ods-colours-basic-background-elevated);
+  box-shadow: var(--ods-elevation-shadow);
+}
+li button { width: 100%; border: 0; background: transparent; }
+li button[aria-selected='true'], li button:hover { background: var(--ods-colours-basic-accent-subtle); }

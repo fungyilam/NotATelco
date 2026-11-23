@@ -1,0 +1,11 @@
+body {
+  margin: 0;
+  font-family: var(--ods-typography-font-family);
+  background: var(--ods-colours-basic-background);
+  color: var(--ods-colours-basic-text);
+}
+
+.sb-matrix {
+  display: grid;
+  gap: 16px;
+}

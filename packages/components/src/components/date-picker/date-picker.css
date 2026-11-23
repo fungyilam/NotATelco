@@ -1,0 +1,12 @@
+@import "../../styles/base.css";
+:host { position: relative; display: inline-block; }
+label { display: grid; gap: 8px; }
+.control { display: flex; align-items: center; min-height: 48px; border: 1.5px solid var(--ods-colours-basic-stroke-subtle); border-radius: var(--ods-radius-small); padding: 0 8px 0 16px; }
+input { border: 0; background: transparent; color: inherit; font: inherit; width: 140px; }
+button { border: 0; background: transparent; color: inherit; cursor: pointer; }
+.calendar { position: absolute; z-index: 4; margin-top: 8px; padding: 12px; width: 280px; border-radius: var(--ods-radius-small); background: var(--ods-colours-basic-background-elevated); box-shadow: var(--ods-elevation-shadow); }
+header { display: flex; justify-content: space-between; align-items: center; }
+.grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; margin-top: 8px; }
+.grid button, .dow { height: 32px; border-radius: var(--ods-radius-full); }
+.grid button[aria-pressed='true'] { background: var(--ods-colours-basic-accent); color: var(--ods-colours-basic-text-on-accent); }
+.dow { display: grid; place-items: center; color: var(--ods-colours-basic-text-recessive); font-size: 12px; }

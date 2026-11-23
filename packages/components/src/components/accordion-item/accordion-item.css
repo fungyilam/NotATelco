@@ -1,0 +1,5 @@
+@import "../../styles/base.css";
+:host { display: block; border-bottom: 1px solid var(--ods-colours-basic-stroke-subtle); }
+h3 { margin: 0; font-size: inherit; }
+button { width: 100%; min-height: var(--ods-sizing-component-12); display: flex; justify-content: space-between; align-items: center; gap: 12px; background: transparent; border: 0; color: inherit; cursor: pointer; text-align: left; font-weight: var(--ods-typography-body-m-bold-weight); padding: 0; }
+.panel { padding: 0 0 var(--ods-spacing-component-5); color: var(--ods-colours-basic-text-recessive); }

@@ -1,0 +1,5 @@
+@import "../../styles/base.css";
+ol { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin: 0; padding: 0; align-items: center; }
+::slotted(a), ::slotted(span) { color: var(--ods-colours-basic-text-recessive); }
+::slotted(a) { color: var(--ods-colours-functional-info); }
+::slotted(*:not(:last-child))::after { content: "/"; margin-left: 8px; color: var(--ods-colours-basic-text-recessive); }
