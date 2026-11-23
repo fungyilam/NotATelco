@@ -7,4 +7,6 @@ packages/components/src/icons.js
 .stencil
 *.tsbuildinfo
 .DS_Store
-src/global/tokens.css
+__pycache__/
+*.pyc
+packages/components/src/global/tokens.css
