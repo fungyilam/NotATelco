@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+set -euo pipefail
+# Storybook consumes the built Stencil output (dist/ and loader/), so build it first.
+pnpm --filter @ods/components build
+cd apps/storybook
+exec pnpm exec storybook dev --port "$PORT" --host 0.0.0.0 --ci --no-open
