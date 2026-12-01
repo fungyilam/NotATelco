@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+pnpm build
+[[ -d "apps/storybook/storybook-static" ]] || {
+  echo "Expected build output at apps/storybook/storybook-static" >&2
+  exit 1
+}
+figma make deploy --build-dir "apps/storybook/storybook-static"

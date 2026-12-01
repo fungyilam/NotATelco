@@ -1,0 +1,19 @@
+{
+  // Storybook reads the prebuilt Stencil output; rebuild it when component sources change.
+  "installOn": ["package.json", "pnpm-lock.yaml", "pnpm-workspace.yaml", "**/package.json"],
+  "restartOn": {
+    "includes": [
+      "packages/components/src/**",
+      "packages/components/scripts/**",
+      "packages/components/stencil.config.ts",
+      "packages/tokens/src/**",
+      "packages/icons/src/**",
+      "apps/storybook/.storybook/**"
+    ],
+    "excludes": [
+      "packages/components/src/components.d.ts",
+      "packages/components/src/icons.js",
+      "packages/components/src/global/tokens.css"
+    ]
+  }
+}
